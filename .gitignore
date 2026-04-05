@@ -1,0 +1,27 @@
+# プロジェクト固有設定（非公開）
+CLAUDE.md
+
+# PMO管理ディレクトリ（非公開）
+pmo/
+
+# 設定ファイル（非公開）
+config/
+
+# ユーザーデータ（非公開）
+data/
+
+# rawデータ本体（非公開）ディレクトリ構造は保持
+raw/**
+!raw/**/
+!raw/**/.gitkeep
+
+# wikiコンテンツ（非公開）ディレクトリ構造は保持
+wiki/**
+!wiki/**/
+!wiki/**/.gitkeep
+
+# System
+.DS_Store
+
+# Obsidian
+.obsidian/
